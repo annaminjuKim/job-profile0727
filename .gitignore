@@ -1,5 +1,5 @@
- # 임시 메모 파일
-   *.tmp
+# 임시 메모 파일
+*.tmp
 
-   # 개인용 VS Code 설정 폴더
-   .vscode/
+# 개인용 VS Code 설정 폴더
+.vscode/
